@@ -7,7 +7,9 @@
 
 // n32: unasigned 32 bit int
 pub fn fizzbuzz(n: u32) -> String {
-    if is_divisible_by(n, 3) {
+    if is_divisible_by(n, 3) && is_divisible_by(n, 5) {
+        "FizzBuzz".to_string()
+    } else if is_divisible_by(n, 3) {
         "Fizz".to_string()
     } else if is_divisible_by(n, 5) {
         "Buzz".to_string()
@@ -56,5 +58,10 @@ mod tests {
     #[test]
     fn number_divisible_by_5_is_returned_as_buzz() {
         assert_eq!(fizzbuzz(5), "Buzz");
+    }
+
+    #[test]
+    fn number_divisible_by_5_and_3_is_returned_as_fizzbuzz() {
+        assert_eq!(fizzbuzz(15), "FizzBuzz");
     }
 }
