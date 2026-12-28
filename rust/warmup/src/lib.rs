@@ -7,7 +7,7 @@
 
 // n32: unasigned 32 bit int
 pub fn fizzbuzz(n: u32) -> String {
-    if n == 3{
+    if n == 3 {
         "Fizz".to_string()
     } else {
         n.to_string()
@@ -20,13 +20,13 @@ mod tests {
     use super::*;
 
     #[test]
-    fn ordinary_numbers_is_returned_as_text(){
+    fn ordinary_numbers_is_returned_as_text() {
         assert_eq!(fizzbuzz(1), "1");
         assert_eq!(fizzbuzz(2), "2");
     }
 
     #[test]
-    fn number_divisible_by_3_is_returned_as_fizz(){
+    fn number_divisible_by_3_is_returned_as_fizz() {
         assert_eq!(fizzbuzz(3), "Fizz");
     }
 }
