@@ -7,7 +7,14 @@
 
 // n32: unasigned 32 bit int
 pub fn fizzbuzz(n: u32) -> String {
-    "1".to_string()
+
+    if n == 1 {
+        "1".to_string()
+    } else if n == 2 {
+        "2".to_string()
+    } else {
+        n.to_string()
+    }
 }
 
 #[cfg(test)]
@@ -18,5 +25,6 @@ mod tests {
     #[test]
     fn ordinary_numbers_is_returned_as_text(){
         assert_eq!(fizzbuzz(1), "1");
+        assert_eq!(fizzbuzz(2), "2");
     }
 }
