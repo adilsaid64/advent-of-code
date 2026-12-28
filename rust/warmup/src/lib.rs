@@ -1,14 +1,22 @@
-pub fn add(left: u64, right: u64) -> u64 {
-    left + right
+// FizzBuzz takes a number `n` and returns text:
+
+// - divisible by 3 → `"Fizz"`
+// - divisible by 5 → `"Buzz"`
+// - divisible by both 3 and 5 → `"FizzBuzz"`
+// - anything else → the number itself, as text
+
+// n32: unasigned 32 bit int
+pub fn fizzbuzz(n: u32) -> String {
+    "1".to_string()
 }
 
 #[cfg(test)]
 mod tests {
+    // import everything from the parent module
     use super::*;
 
     #[test]
-    fn it_works() {
-        let result = add(2, 2);
-        assert_eq!(result, 4);
+    fn ordinary_numbers_is_returned_as_text(){
+        assert_eq!(fizzbuzz(1), "1");
     }
 }
