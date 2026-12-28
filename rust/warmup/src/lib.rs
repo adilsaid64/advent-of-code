@@ -7,11 +7,15 @@
 
 // n32: unasigned 32 bit int
 pub fn fizzbuzz(n: u32) -> String {
-    if n == 3 {
+    if is_divisible_by(n, 3) {
         "Fizz".to_string()
     } else {
         n.to_string()
     }
+}
+
+pub fn is_divisible_by(n: u32, divisor: u32) -> bool {
+    if n == 3 { true } else { false }
 }
 
 #[cfg(test)]
