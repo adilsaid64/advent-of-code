@@ -14,8 +14,23 @@ pub fn fizzbuzz(n: u32) -> String {
     }
 }
 
+// I know i could have just used `n % divisor == 0`
+// but felt like i'd get more out of this exercise if i tried to write
+// the function my self.
 pub fn is_divisible_by(n: u32, divisor: u32) -> bool {
-    if n == 3 { true } else { false }
+    let mut remaining = n;
+
+    // 6 - 3 = 3
+    // 3 - 3 = 0 -> return true
+    while remaining >= divisor {
+        remaining -= divisor;
+        if remaining == 0 {
+            return true;
+        } else if remaining < divisor {
+            return false;
+        }
+    }
+    false
 }
 
 #[cfg(test)]
@@ -32,5 +47,6 @@ mod tests {
     #[test]
     fn number_divisible_by_3_is_returned_as_fizz() {
         assert_eq!(fizzbuzz(3), "Fizz");
+        assert_eq!(fizzbuzz(6), "Fizz");
     }
 }
