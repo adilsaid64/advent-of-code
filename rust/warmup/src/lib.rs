@@ -48,5 +48,6 @@ mod tests {
     fn number_divisible_by_3_is_returned_as_fizz() {
         assert_eq!(fizzbuzz(3), "Fizz");
         assert_eq!(fizzbuzz(6), "Fizz");
+        assert_eq!(fizzbuzz(9), "Fizz");
     }
 }
