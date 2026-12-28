@@ -24,17 +24,13 @@ pub fn fizzbuzz(n: u32) -> String {
 pub fn is_divisible_by(n: u32, divisor: u32) -> bool {
     let mut remaining = n;
 
+    // n - divisor
     // 6 - 3 = 3
     // 3 - 3 = 0 -> return true
     while remaining >= divisor {
         remaining -= divisor;
-        if remaining == 0 {
-            return true;
-        } else if remaining < divisor {
-            return false;
-        }
     }
-    false
+    remaining == 0
 }
 
 #[cfg(test)]
@@ -63,5 +59,6 @@ mod tests {
     #[test]
     fn number_divisible_by_5_and_3_is_returned_as_fizzbuzz() {
         assert_eq!(fizzbuzz(15), "FizzBuzz");
+        assert_eq!(fizzbuzz(0), "FizzBuzz");
     }
 }
