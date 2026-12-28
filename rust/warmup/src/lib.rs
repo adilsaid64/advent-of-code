@@ -7,14 +7,7 @@
 
 // n32: unasigned 32 bit int
 pub fn fizzbuzz(n: u32) -> String {
-
-    if n == 1 {
-        "1".to_string()
-    } else if n == 2 {
-        "2".to_string()
-    } else {
-        n.to_string()
-    }
+    n.to_string()
 }
 
 #[cfg(test)]
